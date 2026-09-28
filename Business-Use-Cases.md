@@ -1,2 +1,3 @@
 
-<img width="1405" height="2800" alt="Basement Coders use case" src="https://github.com/user-attachments/assets/33ed1b48-ef28-4c34-b3cd-037ba80eaf26" />
+
+<img width="2638" height="4375" alt="Basement Coders use case" src="https://github.com/user-attachments/assets/fedcb58d-dd65-4bb4-a079-8e17737f3a61" />
