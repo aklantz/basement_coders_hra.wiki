@@ -1,3 +1,3 @@
 
-<img width="auto" height="auto" alt="Basement Coders UML - BasementCoders_UML" src="https://github.com/user-attachments/assets/11e18f42-69f4-4065-866d-d5807d84980b" />
 
+<img width="auto" height="auto" alt="uml-class-diagram" src="https://github.com/user-attachments/assets/c5804164-8904-4433-bec1-830c0e668a26" />
