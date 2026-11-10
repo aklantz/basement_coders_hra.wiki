@@ -1,3 +1,4 @@
-<img src="https://github.com/aklantz/basement_coders_hra/blob/main/docs/Basement%20Coders%20Prototype.pdf" alt="Basement Coders Prototype 1" width="auto" height="auto" />
 
-<img width=auto height=auto alt="Basement Coders Prototype 1" src="https://github.com/aklantz/basement_coders_hra/blob/main/docs/Basement%20Coders%20Prototype.pdf" />
+# Prototype 1
+
+<img width="3330" height="7856" alt="Basement Coders Prototype" src="https://github.com/user-attachments/assets/057eed83-515c-49f7-89ef-c5fc7239e96c" />
