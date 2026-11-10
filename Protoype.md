@@ -1,1 +1,2 @@
-![Basement Coders Prototype](https://github.com/user-attachments/files/34632688/Basement.Coders.Prototype.pdf)
+<img src="https://github.com/aklantz/basement_coders_hra/blob/main/docs/Basement%20Coders%20Prototype.pdf" alt="Basement Coders Prototype 1" width="auto" height="auto" />
+
